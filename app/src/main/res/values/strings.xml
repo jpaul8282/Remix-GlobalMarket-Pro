@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">GlobalMarket Pro</string>
+    <string name="paymentsheet_mode_label">PaymentSheet</string>
+    <string name="paymentsheet_config_title">Stripe PaymentSheet Configuration</string>
+    <string name="paymentsheet_customer_presets_label">Simulated Customer Profile</string>
+    <string name="paymentsheet_simulated_outcome_label">Simulated Checkout Outcome</string>
+    <string name="paymentsheet_launch_sim_cta">Simulate PaymentSheet Checkout</string>
+    <string name="paymentsheet_launch_native_cta">Launch Native Stripe Sheet</string>
+    <string name="main_checkout_button">Checkout</string>
+    <string name="scanner_scan_sku_qr">Scan SKU QR</string>
+    <string name="scanner_camera_rationale">Camera access is used only to scan product SKU QR codes and payment barcodes on-device via Google ML Kit. No photos or video are stored or uploaded.</string>
+    <string name="enterprise_suite_title">Enterprise Command Suite</string>
+    <string name="enterprise_copilot_cta">Gemini AI Copilot</string>
+    <string name="enterprise_3d_scene_cta">3D Terminal Scene</string>
+    <string name="enterprise_sql_inspector_cta">SQLite &amp; Cloud Ledger</string>
+    <string name="enterprise_aircard_studio_cta">AirCard Studio &amp; Repair StripeHost</string>
+    <string name="enterprise_customer_portal_cta">Customer Portal • FitTrack Sandbox</string>
+    <string name="enterprise_department_workflows_cta">Afdelingswerkstromen • 12 AI-assistenten</string>
+</resources>

@@ -1,0 +1,10 @@
+[project]
+name = "banking-fastapi-backend"
+version = "0.1.0"
+description = "FastAPI + Supabase banking backend with drop-in Stripe & Global Payments providers"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["."]
